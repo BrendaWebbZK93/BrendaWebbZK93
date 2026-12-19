@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hey, I'm BrendaWebbZK93 🔐
 
-<!--
-**BrendaWebbZK93/BrendaWebbZK93** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer · Catalan native, Estonian speaker
 
-Here are some ideas to get you started:
+> Good evening 🎨 Software architect • Java & Kotlin • learning Hungarian • piano & indie games ⚡
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** `JavaScript & Node.js` · `Python & SQL` · `Go & PostgreSQL` · `C#` · `Rust & WebAssembly` · `C & Linux`
+
+### Languages
+
+- Conversational Lithuanian
+
+### About me
+
+- 🌱 Learning Norwegian and Finnish
+- 🔭 Currently building a static site generator
+- 🗣️ Native Lithuanian, conversational Polish
+
+### Currently
+
+- 🔨 Building a bot for personal use
+- 🧪 Exploring open source
+- 📚 Learning TypeScript and Rust
